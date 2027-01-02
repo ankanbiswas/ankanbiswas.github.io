@@ -1,7 +1,6 @@
 # ankanbiswas.github.io
 
-My personal website: https://ankanbiswas.github.io
+Forwards to my website: https://ankanbiswas.me
 
-- `index.html`: all the text. Edit it on GitHub with the pencil icon and commit; the site updates in a minute or two.
-- `style.css`: colours, fonts and layout.
-- `images/`: photo and tab icon.
+The earlier full version of this site is kept under the tag `full-site`.
+To bring it back: `git checkout full-site -- .`, delete `404.html`, commit and push.
